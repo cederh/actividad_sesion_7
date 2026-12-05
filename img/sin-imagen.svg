@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Producto sin imagen">
+    <!-- Fondo claro -->
+    <rect width="600" height="600" fill="#f4f4f1" />
+
+    <!-- Sombra -->
+    <ellipse cx="300" cy="487" rx="175" ry="20" fill="#e6e6e2" />
+
+    <!-- Caja -->
+    <g stroke="#f4f4f1" stroke-width="10" stroke-linejoin="round">
+        <!-- Cara frontal -->
+        <polygon points="130,225 300,295 300,480 130,410" fill="#d2d2d2" />
+        <!-- Cara lateral derecha -->
+        <polygon points="300,295 470,225 470,410 300,480" fill="#c7c7c7" />
+        <!-- Tapa superior -->
+        <polygon points="130,225 275,165 470,225 300,295" fill="#dcdcdc" />
+    </g>
+
+    <!-- Separación entre las solapas de la tapa -->
+    <polygon points="250,195 268,188 360,250 342,257" fill="#f4f4f1" />
+
+    <!-- Abertura frontal izquierda -->
+    <polygon points="195,250 218,259 218,425 195,416" fill="#f4f4f1" />
+
+    <!-- Pliegue central -->
+    <line x1="300" y1="295" x2="300" y2="480" stroke="#f4f4f1" stroke-width="10" />
+</svg>
