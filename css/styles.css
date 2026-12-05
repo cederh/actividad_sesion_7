@@ -1,23 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
+    margin: 0;
+    padding: 20px;
     font-family: Arial, Helvetica, sans-serif;
-    margin: 20px;
+    background-color: #f4f6f8;
+    color: #222222;
+}
+
+.contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
 }
 
 form {
-    padding: 10px;
-    border: 1px solid gray;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.campo {
+    flex: 1;
+    min-width: 220px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
 }
 
 button {
-    padding: 5px 10px;
+    padding: 8px 14px;
     border: 0;
+    border-radius: 4px;
     background-color: #046c25;
     color: white;
     cursor: pointer;
 }
 
-#terms button {
+button:hover {
+    background-color: #0ac444;
+}
+
+button:disabled {
+    background-color: #999999;
+    cursor: not-allowed;
+}
+
+#terms {
+    margin: 12px 0;
+}
+
+.termino {
     margin: 3px;
+    padding: 4px 10px;
+    border: 1px solid #046c25;
+    border-radius: 15px;
+    background-color: #e0f2e9;
+    color: #046c25;
+}
+
+.termino:hover {
+    background-color: #c8e6d5;
+}
+
+#mensaje {
+    font-weight: bold;
 }
 
 .error {
@@ -28,16 +95,23 @@ button {
     color: green;
 }
 
+.info {
+    color: #555555;
+}
+
 .productos {
     display: flex;
     flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
 }
 
 .tarjeta {
-    width: 200px;
-    margin: 10px;
+    width: 220px;
     padding: 10px;
-    border: 1px solid gray;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
 }
 
 .tarjeta img {
@@ -46,6 +120,20 @@ button {
     object-fit: contain;
 }
 
-#infoPagina {
-    margin: 0 10px;
+.tarjeta h3 {
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+
+.tarjeta p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.paginacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
 }
